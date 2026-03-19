@@ -1,0 +1,224 @@
+/* ===== ASSIGNMENT CONTAINER ===== */
+.assignment-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.assignment-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.assignment-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+/* ===== ASSIGNMENT LIST ===== */
+.assignments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.assignment-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: all var(--transition);
+    cursor: pointer;
+}
+
+.assignment-card:hover {
+    border-color: var(--border-accent);
+    box-shadow: var(--shadow-glow);
+    transform: translateX(4px);
+}
+
+.assignment-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, rgba(124, 90, 240, 0.2), rgba(168, 85, 247, 0.1));
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.assignment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.assignment-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.assignment-meta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.assignment-meta-item {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* ===== STATUS BADGES ===== */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+}
+
+.status-badge.pending {
+    background: var(--warning-bg);
+    color: var(--warning);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.status-badge.submitted {
+    background: rgba(6, 182, 212, 0.12);
+    color: #22d3ee;
+    border: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+.status-badge.graded {
+    background: var(--success-bg);
+    color: var(--success);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.status-badge.open {
+    background: rgba(124, 90, 240, 0.12);
+    color: var(--accent-light);
+    border: 1px solid var(--border-accent);
+}
+
+/* ===== CREATE ASSIGNMENT FORM ===== */
+.create-assignment-form {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+}
+
+.create-assignment-form h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+/* ===== DETAIL VIEW ===== */
+.assignment-detail {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+}
+
+.assignment-detail h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.assignment-description {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+/* ===== SUBMISSION UPLOAD ===== */
+.submission-section {
+    background: var(--bg-glass);
+    border: 1px dashed var(--border-accent);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.submission-section label {
+    display: inline-block;
+    cursor: pointer;
+    color: var(--accent-light);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.submission-section input[type="file"] {
+    display: none;
+}
+
+/* ===== GRADE FORM ===== */
+.grade-form {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.grade-form h4 {
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+/* ===== SUBMISSIONS LIST ===== */
+.submission-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    margin-bottom: 10px;
+    transition: border-color var(--transition);
+}
+
+.submission-item:hover {
+    border-color: var(--border-accent);
+}
+
+.submission-student {
+    flex: 1;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+}
+
+.submission-time {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}

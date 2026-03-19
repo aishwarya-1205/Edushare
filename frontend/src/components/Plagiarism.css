@@ -1,0 +1,202 @@
+/* ===== PLAGIARISM CONTAINER ===== */
+.plagiarism-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.plagiarism-container h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+.plagiarism-container>p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-top: -16px;
+}
+
+/* ===== INPUT SECTION ===== */
+.plagiarism-form {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+}
+
+.plagiarism-form label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+}
+
+.plagiarism-textarea {
+    width: 100%;
+    padding: 16px;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    resize: vertical;
+    min-height: 200px;
+    line-height: 1.7;
+    transition: all var(--transition);
+    margin-bottom: 16px;
+}
+
+.plagiarism-textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.plagiarism-textarea::placeholder {
+    color: var(--text-muted);
+}
+
+/* ===== RESULT SECTION ===== */
+.plagiarism-result {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    animation: fadeInUp 0.4s ease;
+}
+
+.result-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.result-header h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* ===== SCORE DISPLAY ===== */
+.score-display {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    background: var(--bg-glass);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    margin-bottom: 24px;
+}
+
+.score-ring {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.score-ring.low {
+    background: linear-gradient(135deg, var(--success), #34d399);
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.35);
+}
+
+.score-ring.medium {
+    background: linear-gradient(135deg, var(--warning), #fde68a);
+    box-shadow: 0 8px 24px rgba(251, 191, 36, 0.35);
+}
+
+.score-ring.high {
+    background: linear-gradient(135deg, var(--error), #fca5a5);
+    box-shadow: 0 8px 24px rgba(248, 113, 113, 0.35);
+}
+
+.score-info h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.score-info p {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ===== SIMILAR SOURCES ===== */
+.similar-sources {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.source-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition);
+}
+
+.source-item:hover {
+    border-color: var(--border-accent);
+}
+
+.source-similarity {
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 50px;
+    flex-shrink: 0;
+}
+
+.source-similarity.low {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.source-similarity.medium {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.source-similarity.high {
+    background: var(--error-bg);
+    color: var(--error);
+}
+
+.source-url {
+    font-size: 0.85rem;
+    color: var(--accent-light);
+    text-decoration: none;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.source-url:hover {
+    text-decoration: underline;
+}
